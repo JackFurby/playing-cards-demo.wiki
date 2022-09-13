@@ -1,4 +1,17 @@
-The following instructions will set up a local instance of the reporter application for development.
+The following instructions will set up a local instance of the playing cards demo.
+
+1. Install Docker: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+
+
+
+
+
+
+
+
+
+TODO: update below
 
 1. Clone repository to your local machine.
 
