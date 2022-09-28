@@ -45,11 +45,13 @@ The following instructions will set up a local instance of the playing cards dem
 6. Start the application
 
     ```sh
-    docker run -p 5000:5000 playing-cards-demo
+    docker run -p 5000:5000 --env PLAYING_CARDS_DEMO_CAMERA="<video0>" --env PLAYING_CARDS_DEMO_MODEL=independent.pth playing-cards-demo
     ```
+
+    Environmental variables are pased to the container with the `--env` flag. `PLAYING_CARDS_DEMO_CAMERA` supports local cameras (e.g. `<video0>`) or IP cameras (e.g. `http://192.168.0.5/mjpg/video.mjpg`). `PLAYING_CARDS_DEMO_MODEL` sets the file name and extension for a Pytorch model.
 
     To pass through a USB camera the `--device` flag will need to be added.
     
     ```sh
-    docker run -p 5000:5000 --device=/dev/video0 playing-cards-demo
+    docker run -p 5000:5000 --device=/dev/video0 --env PLAYING_CARDS_DEMO_CAMERA="<video0>" --env PLAYING_CARDS_DEMO_MODEL=independent.pth playing-cards-demo
     ```
