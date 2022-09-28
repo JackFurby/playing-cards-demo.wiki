@@ -41,7 +41,7 @@ The following instructions will set up a local instance of the playing cards dem
     PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
-    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)  
+    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. `<video0>`) or IP cameras (e.g. `http://192.168.0.5/mjpg/video.mjpg`)  
     PLAYING_CARDS_DEMO_MODEL sets the file name and extension for a Pytorch model
 
     **Unix based systems**:
@@ -60,7 +60,7 @@ The following instructions will set up a local instance of the playing cards dem
     export PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
-    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)  
+    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. `<video0>`) or IP cameras (e.g. `http://192.168.0.5/mjpg/video.mjpg`)  
     PLAYING_CARDS_DEMO_MODEL sets the file name and extension for a Pytorch model
 
     iii. Save the variables
