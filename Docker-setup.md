@@ -19,7 +19,7 @@ The following instructions will set up a local instance of the playing cards dem
     **Model**: Place a Pytorch model file in `playing-cards-demo/playing_cards_app/demo/model_saves/<model_file>`  
     **Example inputs**: Place example model inputs into the folder `playing-cards-demo/playing_cards_app/static/examples`  
 
-4. Setup environmental variables in `config.py`  
+4. Setup environmental variables in `config.py` (optional) 
 
     a. Open `config.py`  
     b. Set config parameters  
@@ -27,9 +27,7 @@ The following instructions will set up a local instance of the playing cards dem
     ```
     UPLOAD_EXTENSIONS: List of accepts file types for model input images
     UPLOAD_FOLDER: Folder for user uploads and results
-    CAMERA: Camera device. This supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)
     CONCEPT_SORT: Sort method for model concept predictions. Options are: index, softmax or concept
-    MODEL_NAME: File name and extension for Pytorch filename
     ```
 
     *note*: `CAMERA` set to `<video>` may not work on all operating systems. Only tested on unix.
