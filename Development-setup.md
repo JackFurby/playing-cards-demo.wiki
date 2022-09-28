@@ -37,7 +37,7 @@ The following instructions will set up a local instance of the playing cards dem
     iii. Set a variable for each of the following
 
     ```sh
-    PLAYING_CARDS_DEMO_CAMERA="<device0>"
+    PLAYING_CARDS_DEMO_CAMERA="<video0>"
     PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
@@ -56,7 +56,7 @@ The following instructions will set up a local instance of the playing cards dem
     ii. Enter the following variables
 
     ```sh
-    export PLAYING_CARDS_DEMO_CAMERA="<device0>"
+    export PLAYING_CARDS_DEMO_CAMERA="<video0>"
     export PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
