@@ -25,11 +25,6 @@ The following instructions will set up a local instance of the playing cards dem
     **Example inputs**: Place example model inputs into the folder `playing-cards-demo/playing_cards_app/static/examples`  
 
 
-
-
-
-
-
 5. Setup environmental variables for `config.py`  
     For some aspects of the demo to function we will need to provide an environmental variable. To set these variables follow the corresponding steps for your operating system.
 
@@ -46,7 +41,7 @@ The following instructions will set up a local instance of the playing cards dem
     PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
-    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)
+    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)  
     PLAYING_CARDS_DEMO_MODEL sets the file name and extension for a Pytorch model
 
     **Unix based systems**:
@@ -65,7 +60,7 @@ The following instructions will set up a local instance of the playing cards dem
     export PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
-    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)
+    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)  
     PLAYING_CARDS_DEMO_MODEL sets the file name and extension for a Pytorch model
 
     iii. Save the variables
