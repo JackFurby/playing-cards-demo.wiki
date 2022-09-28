@@ -24,20 +24,54 @@ The following instructions will set up a local instance of the playing cards dem
     **Model**: Place a Pytorch model file in `playing-cards-demo/playing_cards_app/demo/model_saves/<model_file>`  
     **Example inputs**: Place example model inputs into the folder `playing-cards-demo/playing_cards_app/static/examples`  
 
-5. Setup environmental variables in `config.py`  
 
-    a. Open `config.py`  
-    b. Set config parameters  
+
+
+
+
+
+5. Setup environmental variables for `config.py`  
+    For some aspects of the demo to function we will need to provide an environmental variable. To set these variables follow the corresponding steps for your operating system.
+
+    **Windows**:
+
+    i. Open `Control Panel`
+
+    ii. Click on the Advanced system settings link and then click `Environment Variables`. Click create new variable under your users Environment Variables.
+
+    iii. Set a variable for each of the following
+
+    ```sh
+    PLAYING_CARDS_DEMO_CAMERA="<device0>"
+    PLAYING_CARDS_DEMO_MODEL="independent.pth"
+    ```
+
+    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)
+    PLAYING_CARDS_DEMO_MODEL sets the file name and extension for a Pytorch model
+
+    **Unix based systems**:
+
+    i.
+
+    ```sh
+    nano ~/.bash_profile
 
     ```
-    UPLOAD_EXTENSIONS: List of accepts file types for model input images
-    UPLOAD_FOLDER: Folder for user uploads and results
-    CAMERA: Camera device. This supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)
-    CONCEPT_SORT: Sort method for model concept predictions. Options are: index, softmax or concept
-    MODEL_NAME: File name and extension for Pytorch filename
+
+    ii. Enter the following variables
+
+    ```sh
+    export PLAYING_CARDS_DEMO_CAMERA="<device0>"
+    export PLAYING_CARDS_DEMO_MODEL="independent.pth"
     ```
 
-    *note*: `CAMERA` set to `<video>` may not work on all operating systems. Only tested on unix.
+    PLAYING_CARDS_DEMO_CAMERA supports local cameras (e.g. <video0>) or IP cameras (e.g. http://192.168.0.5/mjpg/video.mjpg)
+    PLAYING_CARDS_DEMO_MODEL sets the file name and extension for a Pytorch model
+
+    iii. Save the variables
+    ```sh
+    source ~/.bash_profile
+    ```
 
 6. Start the application
 
