@@ -10,3 +10,4 @@ Welcome to the playing cards demo wiki. Please navigate to the page you wish to 
 * [Docker Setup](Docker-setup)
 * [Application structure](Application-structure)
 * [Routes](Routes)
+* [Troubleshooting](Troubleshooting)
