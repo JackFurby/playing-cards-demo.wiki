@@ -28,3 +28,4 @@ This is because a webcam can only accept one program / device to use it at a tim
 1. Install FFMPEG
 2. Install https://github.com/umlaeute/v4l2loopback and create a virtual webcam
 3. Run the command `ffmpeg -i "/dev/video4" -map 0:v -f v4l2 "/dev/video6"` where `video4` is the physical webcam and `video6` is the virtual webcam
+4. Set the device used in the demo to the virtual webcam
